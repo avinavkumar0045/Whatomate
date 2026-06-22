@@ -131,3 +131,19 @@ cd frontend && npm run dev   # Frontend (port 3000)
 ## License
 
 See [LICENSE](LICENSE) for details.
+
+🌟🌟🌟🌟
+To start it on the local server( 3 terminal simultaneously reqd )
+Terminal 1 : Redis ( look where you save it in your computer )
+cd ~/Documents/whatomate 
+redis-server
+
+Terminal 2 : Backend ( look where you save it in your computer )
+cd ~/Documents/whatomate
+make run-migrate
+
+Terminal 3 : Frontend ( look where you save it in your computer )
+cd ~/Documents/whatomate/frontend
+npm run dev
+
+Local: http://localhost:3000
